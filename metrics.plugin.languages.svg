@@ -21,10 +21,10 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="250.8747076074712" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="250.8747076074712" y="0" width="93.68953258680827" height="8" fill="#ffa500"/>
-                    <rect mask="url(#languages-bar)" x="344.5642401942795" y="0" width="92.58607748840801" height="8" fill="#ffff00"/>
-                    <rect mask="url(#languages-bar)" x="437.1503176826875" y="0" width="22.84968231731251" height="8" fill="#008000"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="247.16125105361664" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="247.16125105361664" y="0" width="98.0245517433052" height="8" fill="#ffa500"/>
+                    <rect mask="url(#languages-bar)" x="345.18580279692185" y="0" width="92.30273671515583" height="8" fill="#ffff00"/>
+                    <rect mask="url(#languages-bar)" x="437.4885395120777" y="0" width="22.511460487922353" height="8" fill="#008000"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -37,13 +37,13 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ffa500" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Python
+                        TypeScript
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#ffff00" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        TypeScript
+                        Python
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
